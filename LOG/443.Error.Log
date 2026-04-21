@@ -1,0 +1,16 @@
+[Thu Jun 26 17:03:59.034197 2025] [ssl:warn] [pid 12:tid 12] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Thu Jun 26 17:03:59.034259 2025] [ssl:warn] [pid 12:tid 12] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Jun 26 17:03:59.037105 2025] [ssl:warn] [pid 12:tid 12] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Thu Jun 26 17:03:59.037120 2025] [ssl:warn] [pid 12:tid 12] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Apr 20 23:40:49.068059 2026] [ssl:warn] [pid 12:tid 12] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Apr 20 23:40:49.068220 2026] [ssl:warn] [pid 12:tid 12] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Apr 20 23:40:49.071050 2026] [ssl:warn] [pid 12:tid 12] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Apr 20 23:40:49.071112 2026] [ssl:warn] [pid 12:tid 12] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Apr 20 23:52:28.305520 2026] [ssl:warn] [pid 13:tid 13] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Apr 20 23:52:28.305614 2026] [ssl:warn] [pid 13:tid 13] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Apr 20 23:52:28.308578 2026] [ssl:warn] [pid 13:tid 13] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Apr 20 23:52:28.308611 2026] [ssl:warn] [pid 13:tid 13] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Apr 21 00:18:42.801804 2026] [ssl:warn] [pid 12:tid 12] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Apr 21 00:18:42.801873 2026] [ssl:warn] [pid 12:tid 12] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Apr 21 00:18:42.804619 2026] [ssl:warn] [pid 12:tid 12] AH01906: www.example.com:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Apr 21 00:18:42.804634 2026] [ssl:warn] [pid 12:tid 12] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name

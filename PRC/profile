@@ -1,0 +1,11 @@
+export CHARSET=UTF-8
+export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/SCP:/COM
+export PAGER=less
+export PS1='\[\e[0;1;38;5;36m\][\[\e[0;1;38;5;36m\]Apache\[\e[0;1;38;5;36m\]]\[\e[0;1m\]|\[\e[0;1m\][\[\e[0;3m\]\w\[\e[0;1m\]]\n\[\e[0m\]:\[\e[0m\]: \[\e[0m\]'
+umask 022
+
+for script in /etc/profile.d/*.sh ; do
+        if [ -r $script ] ; then
+                . $script
+        fi
+done

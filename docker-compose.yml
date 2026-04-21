@@ -1,0 +1,99 @@
+version: "3.8"
+
+services:
+  apache:
+    image: deathwalker66/apache
+    container_name: DEV.Apache
+    hostname: dev-apache
+    volumes:
+      # Bind mounts directos
+      - type: bind
+        source: ./APP
+        target: /usr/local/apache2/htdocs
+      - type: bind
+        source: ./CFG/apache/httpd.conf
+        target: /usr/local/apache2/conf/httpd.conf
+      - type: bind
+        source: ./CFG/apache/httpd-ssl.conf
+        target: /usr/local/apache2/conf/extra/httpd-ssl.conf
+      - type: bind
+        source: ./CFG/apache/httpd-vhosts.conf
+        target: /usr/local/apache2/conf/extra/httpd-vhosts.conf
+      - type: bind
+        source: ./LOG
+        target: /var/log
+      - type: bind
+        source: /mnt/Dock/Com
+        target: /COM
+      - type: bind
+        source: ./SCP
+        target: /SCP
+    ports:
+      - target: 22
+        published: 37022
+        protocol: tcp
+        mode: host
+      - target: 80
+        published: 37080
+        protocol: tcp
+        mode: host
+      - target: 443
+        published: 37443
+        protocol: tcp
+        mode: host
+      - target: 8000
+        published: 37800
+        protocol: tcp
+        mode: host
+      - target: 9001
+        published: 37901
+        protocol: tcp
+        mode: host
+      - target: 9002
+        published: 37902
+        protocol: tcp
+        mode: host
+      - target: 9003
+        published: 37903
+        protocol: tcp
+        mode: host
+      - target: 9004
+        published: 37904
+        protocol: tcp
+        mode: host
+      - target: 9005
+        published: 37905
+        protocol: tcp
+        mode: host
+      - target: 9006
+        published: 37906
+        protocol: tcp
+        mode: host
+      - target: 9007
+        published: 37907
+        protocol: tcp
+        mode: host
+      - target: 9008
+        published: 37908
+        protocol: tcp
+        mode: host
+      - target: 9009
+        published: 37909
+        protocol: tcp
+        mode: host
+      - target: 9010
+        published: 37910
+        protocol: tcp
+        mode: host
+    networks:
+      - catnet
+    env_file:
+      - .env
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  catnet:
+    name: catnet
+    external: true
